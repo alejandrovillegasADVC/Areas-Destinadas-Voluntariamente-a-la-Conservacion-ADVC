@@ -12,7 +12,6 @@ Este repositorio reúne, en un solo lugar y con la misma información para todos
 - `docs/Gobernanza y gestión comunitaria/` — Gobernanza del predio certificado y qué sucede una vez certificado.
 - `docs/Formatos, plantillas y herramientas/` — Documentos del trámite CNANP-00-005-B.
 - `docs/Multimedia y videos/` — Videos, solo como enlaces (nunca archivos de video dentro del repositorio).
-- `docs/Administración del repositorio/` — Criterios para mantener este repositorio actualizado.
 
 ## Publicación como página
 

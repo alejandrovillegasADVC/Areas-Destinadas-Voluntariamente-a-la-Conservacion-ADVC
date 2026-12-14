@@ -25,7 +25,6 @@ Para pueblos y comunidades indígenas y afromexicanas, ejidos y comunidades, pro
 | [Gobernanza y gestión comunitaria](Gobernanza%20y%20gesti%C3%B3n%20comunitaria/) | La gobernanza del predio certificado, los deberes del propietario y qué sucede una vez certificado |
 | [Formatos, plantillas y herramientas](Formatos,%20plantillas%20y%20herramientas/) | La lista de documentos del trámite CNANP-00-005-B y las oficinas de CONANP |
 | [Multimedia y videos](Multimedia%20y%20videos/) | Videos de la CONANP (solo enlaces) |
-| [Administración del repositorio](Administraci%C3%B3n%20del%20repositorio/) | Cómo se actualiza este repositorio |
 
 También puedes ir directo a las [preguntas frecuentes](preguntas-frecuentes.html) o a los [enlaces oficiales](enlaces-oficiales.html) de CONANP y SEMARNAT.
 

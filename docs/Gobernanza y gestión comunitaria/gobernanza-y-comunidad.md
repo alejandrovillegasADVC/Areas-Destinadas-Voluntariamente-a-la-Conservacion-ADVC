@@ -27,4 +27,3 @@ La Ley prevé que, con base en los niveles de certificación, las autoridades de
 - [Una vez certificado](una-vez-certificado.html)
 - [Quién puede certificar](../Marco%20normativo%20y%20certificaci%C3%B3n/quien-puede-certificar.html)
 - [Los cinco pasos para certificarse](../Gu%C3%ADas%20t%C3%A9cnicas%20y%20metodolog%C3%ADas/los-cinco-pasos.html)
-- [Cómo se actualiza este repositorio](../Administraci%C3%B3n%20del%20repositorio/como-se-actualiza.html)
