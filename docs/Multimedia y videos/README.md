@@ -4,7 +4,7 @@ Videos de la CONANP. **Solo enlaces: ningún archivo de video se guarda en este 
 
 ## Páginas de esta sección
 
-- [Videos](videos.html) — Videos de la CONANP explicando qué es una ADVC y entregando certificados.
+- [Videos](videos.html) — Videos y publicaciones de la CONANP sobre las ADVC en YouTube, Instagram, Facebook y LinkedIn: qué son, cómo se certifican, testimonios y entregas de certificados.
 
 ## También te puede interesar
 
