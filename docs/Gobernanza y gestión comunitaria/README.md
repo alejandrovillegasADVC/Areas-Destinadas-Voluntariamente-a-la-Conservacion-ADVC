@@ -10,6 +10,6 @@ Derechos, participación, consentimiento libre, previo e informado, reparto de b
 
 ## También te puede interesar
 
-- [Quién puede certificar](../Marco%20normativo%20y%20certificaci%C3%B3n/quien-puede-certificar.html)
+- [¿Quién puede certificar?](../Marco%20normativo%20y%20certificaci%C3%B3n/quien-puede-certificar.html)
 - [La Estrategia de Manejo](../Gu%C3%ADas%20t%C3%A9cnicas%20y%20metodolog%C3%ADas/estrategia-de-manejo.html)
 - [Preguntas frecuentes](../preguntas-frecuentes.html)
