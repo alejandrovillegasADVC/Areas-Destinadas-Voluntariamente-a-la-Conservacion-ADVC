@@ -6,7 +6,7 @@ Derechos, participación, consentimiento libre, previo e informado, reparto de b
 
 - [Gobernanza y gestión comunitaria](gobernanza-y-comunidad.html) — La asamblea decide, quién administra, CLPI y participación.
 - [Consentimiento libre, previo e informado](consentimiento-libre-previo-e-informado.html) — Guía práctica: qué es el CLPI, cuándo se necesita, el paso a paso de la asamblea y los modelos de acta y de carta de consentimiento.
-- [Una vez certificado, qué sucede](una-vez-certificado.html) — Deberes del propietario, lo que hace la CONANP y lo que no cambia con el certificado.
+- [Una vez certificado, ¿qué sucede?](una-vez-certificado.html) — Deberes del propietario, lo que hace la CONANP y lo que no cambia con el certificado.
 
 ## También te puede interesar
 
